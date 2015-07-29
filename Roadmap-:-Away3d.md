@@ -35,6 +35,7 @@
   - Intermediate_MouseInteraction.as
   - Intermediate_OnkbaAWDAnimation.as
   - [Intermediate_ParticleExplosions.as](http://sushihangover.github.io/play/playscript-away3d-Intermediate-ParticleExplosions-demo.html)
+  - [Intermediate_PlayScriptParticleExplosions.as](http://sushihangover.github.io/play/playscript-away3d-PlayscriptLogoParticles.html)
   - Intermediate_ParticleTrails.as
   - Intermediate_PerelithKnightMD2.as
   - Intermediate_PlanarReflections.as
@@ -47,4 +48,3 @@
   - Advanced_TerrainDemo.as
 
 ***
-
