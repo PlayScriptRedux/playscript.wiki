@@ -20,7 +20,7 @@
 - Away3d Examples Upgrades:
   - Needs review to determine what updates are available and work needed to merge them in.
 - Away3d Examples/Demos (Tested/Working versions have videos)
-  - Basic_Fire.as
+  - [Basic_Fire.as](http://sushihangover.github.io/play/playscript-away3d-FireDemoWithScout.html)
   - Basic_Load3DS.as
   - Basic_Particles.as
   - Basic_Shading.as
