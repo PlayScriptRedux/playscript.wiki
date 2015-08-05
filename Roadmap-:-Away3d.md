@@ -23,7 +23,7 @@
   - [Basic_Fire.as](http://sushihangover.github.io/play/playscript-away3d-FireDemoWithScout.html)
   - Basic_Load3DS.as
   - Basic_Particles.as
-  - Basic_Shading.as
+  - [Basic_Shading.as](http://sushihangover.github.io/play/playscript-away3d-shading.html)
   - Basic_SkyBox.as
   - Basic_Stereo.as
   - Basic_Tweening3D.as
